@@ -1,0 +1,55 @@
+{
+  "expo": {
+    "name": "Solar Field",
+    "slug": "solar-field-app",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "scheme": "solarfield",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.solarfield.app",
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "Solar Field uses your location to plot leads on the map and log activity at the door.",
+        "NSLocationAlwaysAndWhenInUseUsageDescription": "Solar Field uses your location to plot leads on the map and log activity at the door.",
+        "NSCameraUsageDescription": "Solar Field uses the camera to capture photos of roofs and shade conditions.",
+        "NSPhotoLibraryUsageDescription": "Solar Field attaches existing photos to lead records.",
+        "ITSAppUsesNonExemptEncryption": false
+      }
+    },
+    "android": {
+      "package": "com.solarfield.app",
+      "permissions": [
+        "ACCESS_COARSE_LOCATION",
+        "ACCESS_FINE_LOCATION",
+        "CAMERA",
+        "READ_MEDIA_IMAGES"
+      ]
+    },
+    "plugins": [
+      "expo-router",
+      "expo-secure-store",
+      [
+        "expo-location",
+        {
+          "locationAlwaysAndWhenInUsePermission": "Solar Field uses your location to plot leads on the map and log activity at the door."
+        }
+      ],
+      [
+        "@rnmapbox/maps",
+        {
+          "RNMapboxMapsDownloadToken": "INSERT_MAPBOX_DOWNLOAD_TOKEN"
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true
+    },
+    "extra": {
+      "supabaseUrl": "SUPABASE_URL_PLACEHOLDER",
+      "supabaseAnonKey": "SUPABASE_ANON_KEY_PLACEHOLDER",
+      "mapboxAccessToken": "MAPBOX_ACCESS_TOKEN_PLACEHOLDER"
+    }
+  }
+}
